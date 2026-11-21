@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Climate Explorer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Climate Explorer</h1>
+    <p>Is your city warming? Berkeley Earth annual temperatures by city.</p>
+  </header>
+  <div id="banner" hidden></div>
+  <main>
+    <section class="controls">
+      <label>City <select id="city"></select></label>
+      <label>From <input id="from" type="number"></label>
+      <label>To <input id="to" type="number"></label>
+      <label><input type="checkbox" id="anom"> Anomaly vs 1951–1980</label>
+      <button id="export">Export CSV</button>
+    </section>
+    <section id="kpis" class="kpis"></section>
+    <section class="card"><canvas id="chart" width="900" height="360"></canvas></section>
+    <section class="card"><h2>All cities ranked by warming trend</h2><table id="rank"></table></section>
+    <section class="card" id="quality"></section>
+    <section class="card"><h2>Metric definitions</h2><div id="defs"></div></section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
