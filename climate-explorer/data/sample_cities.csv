@@ -1,0 +1,985 @@
+city,country,year,avg_temp
+Tunis,Tunisia,1850,17.898
+Tunis,Tunisia,1851,18.205
+Tunis,Tunisia,1852,17.912
+Tunis,Tunisia,1853,17.878
+Tunis,Tunisia,1854,17.634
+Tunis,Tunisia,1855,17.923
+Tunis,Tunisia,1856,18.456
+Tunis,Tunisia,1857,18.184
+Tunis,Tunisia,1858,18.432
+Tunis,Tunisia,1859,18.120
+Tunis,Tunisia,1860,18.182
+Tunis,Tunisia,1861,18.102
+Tunis,Tunisia,1862,17.366
+Tunis,Tunisia,1863,18.378
+Tunis,Tunisia,1864,18.243
+Tunis,Tunisia,1865,18.244
+Tunis,Tunisia,1866,17.373
+Tunis,Tunisia,1867,17.356
+Tunis,Tunisia,1868,17.703
+Tunis,Tunisia,1869,17.876
+Tunis,Tunisia,1870,18.191
+Tunis,Tunisia,1871,18.056
+Tunis,Tunisia,1872,18.288
+Tunis,Tunisia,1873,17.828
+Tunis,Tunisia,1874,18.214
+Tunis,Tunisia,1875,18.254
+Tunis,Tunisia,1876,17.838
+Tunis,Tunisia,1877,18.795
+Tunis,Tunisia,1878,18.337
+Tunis,Tunisia,1879,18.599
+Tunis,Tunisia,1880,17.878
+Tunis,Tunisia,1881,17.837
+Tunis,Tunisia,1882,18.002
+Tunis,Tunisia,1883,18.103
+Tunis,Tunisia,1884,18.405
+Tunis,Tunisia,1885,18.259
+Tunis,Tunisia,1886,17.987
+Tunis,Tunisia,1887,17.791
+Tunis,Tunisia,1888,17.972
+Tunis,Tunisia,1889,18.676
+Tunis,Tunisia,1890,17.872
+Tunis,Tunisia,1891,18.300
+Tunis,Tunisia,1892,18.380
+Tunis,Tunisia,1893,17.621
+Tunis,Tunisia,1894,18.244
+Tunis,Tunisia,1895,18.755
+Tunis,Tunisia,1896,17.434
+Tunis,Tunisia,1897,18.119
+Tunis,Tunisia,1898,18.214
+Tunis,Tunisia,1899,17.937
+Tunis,Tunisia,1900,18.471
+Tunis,Tunisia,1901,18.256
+Tunis,Tunisia,1902,17.703
+Tunis,Tunisia,1903,18.628
+Tunis,Tunisia,1904,18.573
+Tunis,Tunisia,1905,18.692
+Tunis,Tunisia,1906,18.899
+Tunis,Tunisia,1907,18.476
+Tunis,Tunisia,1908,18.388
+Tunis,Tunisia,1909,17.829
+Tunis,Tunisia,1910,18.604
+Tunis,Tunisia,1911,18.122
+Tunis,Tunisia,1912,18.195
+Tunis,Tunisia,1913,17.879
+Tunis,Tunisia,1914,18.007
+Tunis,Tunisia,1915,18.191
+Tunis,Tunisia,1916,18.928
+Tunis,Tunisia,1917,17.610
+Tunis,Tunisia,1918,17.849
+Tunis,Tunisia,1919,18.537
+Tunis,Tunisia,1920,19.028
+Tunis,Tunisia,1921,18.692
+Tunis,Tunisia,1922,17.710
+Tunis,Tunisia,1923,17.473
+Tunis,Tunisia,1924,18.633
+Tunis,Tunisia,1925,18.206
+Tunis,Tunisia,1926,18.062
+Tunis,Tunisia,1927,18.911
+Tunis,Tunisia,1928,18.971
+Tunis,Tunisia,1929,18.604
+Tunis,Tunisia,1930,18.649
+Tunis,Tunisia,1931,18.735
+Tunis,Tunisia,1932,19.209
+Tunis,Tunisia,1933,18.830
+Tunis,Tunisia,1934,18.800
+Tunis,Tunisia,1935,18.823
+Tunis,Tunisia,1936,17.987
+Tunis,Tunisia,1937,19.138
+Tunis,Tunisia,1938,19.018
+Tunis,Tunisia,1939,18.858
+Tunis,Tunisia,1940,17.868
+Tunis,Tunisia,1941,18.415
+Tunis,Tunisia,1942,19.016
+Tunis,Tunisia,1943,17.966
+Tunis,Tunisia,1944,18.628
+Tunis,Tunisia,1945,19.121
+Tunis,Tunisia,1946,18.200
+Tunis,Tunisia,1947,19.380
+Tunis,Tunisia,1948,18.968
+Tunis,Tunisia,1949,18.698
+Tunis,Tunisia,1950,18.900
+Tunis,Tunisia,1951,19.042
+Tunis,Tunisia,1952,18.841
+Tunis,Tunisia,1953,19.263
+Tunis,Tunisia,1954,18.552
+Tunis,Tunisia,1955,18.663
+Tunis,Tunisia,1956,19.257
+Tunis,Tunisia,1957,18.863
+Tunis,Tunisia,1958,18.512
+Tunis,Tunisia,1959,19.255
+Tunis,Tunisia,1960,19.475
+Tunis,Tunisia,1961,18.723
+Tunis,Tunisia,1962,18.361
+Tunis,Tunisia,1963,18.871
+Tunis,Tunisia,1964,18.878
+Tunis,Tunisia,1965,18.830
+Tunis,Tunisia,1966,19.524
+Tunis,Tunisia,1967,18.564
+Tunis,Tunisia,1968,19.491
+Tunis,Tunisia,1969,18.492
+Tunis,Tunisia,1970,18.697
+Tunis,Tunisia,1971,19.277
+Tunis,Tunisia,1972,19.489
+Tunis,Tunisia,1973,19.394
+Tunis,Tunisia,1974,19.201
+Tunis,Tunisia,1975,19.133
+Tunis,Tunisia,1976,19.150
+Tunis,Tunisia,1977,19.332
+Tunis,Tunisia,1978,19.045
+Tunis,Tunisia,1979,19.239
+Tunis,Tunisia,1980,19.370
+Tunis,Tunisia,1981,19.155
+Tunis,Tunisia,1982,19.473
+Tunis,Tunisia,1983,19.407
+Tunis,Tunisia,1984,19.999
+Tunis,Tunisia,1985,19.338
+Tunis,Tunisia,1986,19.050
+Tunis,Tunisia,1987,19.086
+Tunis,Tunisia,1988,19.243
+Tunis,Tunisia,1989,19.631
+Tunis,Tunisia,1990,19.141
+Tunis,Tunisia,1991,19.444
+Tunis,Tunisia,1992,20.038
+Tunis,Tunisia,1993,18.291
+Tunis,Tunisia,1994,18.881
+Tunis,Tunisia,1995,19.442
+Tunis,Tunisia,1996,19.518
+Tunis,Tunisia,1997,19.468
+Tunis,Tunisia,1998,19.214
+Tunis,Tunisia,1999,19.663
+Tunis,Tunisia,2000,19.527
+Tunis,Tunisia,2001,19.220
+Tunis,Tunisia,2002,20.415
+Tunis,Tunisia,2003,19.599
+Tunis,Tunisia,2004,19.250
+Tunis,Tunisia,2005,19.446
+Tunis,Tunisia,2006,19.410
+Tunis,Tunisia,2007,19.490
+Tunis,Tunisia,2008,18.438
+Tunis,Tunisia,2009,19.349
+Tunis,Tunisia,2010,19.962
+Tunis,Tunisia,2011,19.106
+Tunis,Tunisia,2012,19.561
+Tunis,Tunisia,2013,19.984
+Paris,France,1850,10.842
+Paris,France,1851,11.097
+Paris,France,1852,9.822
+Paris,France,1853,10.364
+Paris,France,1854,10.371
+Paris,France,1855,10.760
+Paris,France,1856,10.951
+Paris,France,1857,9.445
+Paris,France,1858,10.958
+Paris,France,1859,9.947
+Paris,France,1860,10.804
+Paris,France,1861,9.939
+Paris,France,1862,10.611
+Paris,France,1863,11.024
+Paris,France,1864,10.492
+Paris,France,1865,10.633
+Paris,France,1866,10.882
+Paris,France,1867,10.625
+Paris,France,1868,10.539
+Paris,France,1869,11.194
+Paris,France,1870,11.007
+Paris,France,1871,10.477
+Paris,France,1872,11.699
+Paris,France,1873,10.149
+Paris,France,1874,10.981
+Paris,France,1875,10.516
+Paris,France,1876,10.683
+Paris,France,1877,10.919
+Paris,France,1878,10.734
+Paris,France,1879,10.909
+Paris,France,1880,10.050
+Paris,France,1881,10.065
+Paris,France,1882,10.923
+Paris,France,1883,10.301
+Paris,France,1884,10.284
+Paris,France,1885,10.115
+Paris,France,1886,11.218
+Paris,France,1887,11.019
+Paris,France,1888,11.319
+Paris,France,1889,10.364
+Paris,France,1890,10.748
+Paris,France,1891,10.301
+Paris,France,1892,11.073
+Paris,France,1893,11.412
+Paris,France,1894,10.430
+Paris,France,1895,11.420
+Paris,France,1896,11.201
+Paris,France,1897,10.745
+Paris,France,1898,10.037
+Paris,France,1899,11.399
+Paris,France,1900,10.808
+Paris,France,1901,10.616
+Paris,France,1902,11.027
+Paris,France,1903,11.042
+Paris,France,1904,11.488
+Paris,France,1905,10.492
+Paris,France,1906,11.365
+Paris,France,1907,11.517
+Paris,France,1908,11.514
+Paris,France,1909,10.872
+Paris,France,1910,10.658
+Paris,France,1911,11.374
+Paris,France,1912,11.024
+Paris,France,1913,11.040
+Paris,France,1914,11.571
+Paris,France,1915,10.908
+Paris,France,1916,10.107
+Paris,France,1917,10.883
+Paris,France,1918,10.308
+Paris,France,1919,11.389
+Paris,France,1920,11.201
+Paris,France,1921,10.842
+Paris,France,1922,11.095
+Paris,France,1923,11.444
+Paris,France,1924,11.155
+Paris,France,1925,11.667
+Paris,France,1926,11.125
+Paris,France,1927,11.578
+Paris,France,1928,11.772
+Paris,France,1929,11.832
+Paris,France,1930,10.933
+Paris,France,1931,11.566
+Paris,France,1932,10.477
+Paris,France,1933,10.808
+Paris,France,1934,10.469
+Paris,France,1935,11.696
+Paris,France,1936,10.789
+Paris,France,1937,11.290
+Paris,France,1938,11.232
+Paris,France,1939,11.311
+Paris,France,1940,11.100
+Paris,France,1941,11.444
+Paris,France,1942,12.081
+Paris,France,1943,11.397
+Paris,France,1944,11.606
+Paris,France,1945,11.808
+Paris,France,1946,11.343
+Paris,France,1947,10.932
+Paris,France,1948,11.229
+Paris,France,1949,11.895
+Paris,France,1950,10.822
+Paris,France,1951,11.256
+Paris,France,1952,11.913
+Paris,France,1953,11.842
+Paris,France,1954,11.542
+Paris,France,1955,11.877
+Paris,France,1956,11.636
+Paris,France,1957,11.113
+Paris,France,1958,10.974
+Paris,France,1959,11.360
+Paris,France,1960,12.000
+Paris,France,1961,11.420
+Paris,France,1962,11.301
+Paris,France,1963,11.369
+Paris,France,1964,11.080
+Paris,France,1965,11.662
+Paris,France,1966,11.253
+Paris,France,1967,11.886
+Paris,France,1968,10.812
+Paris,France,1969,11.903
+Paris,France,1970,11.532
+Paris,France,1971,11.028
+Paris,France,1972,12.110
+Paris,France,1973,11.727
+Paris,France,1974,10.961
+Paris,France,1975,11.520
+Paris,France,1976,12.002
+Paris,France,1977,11.719
+Paris,France,1978,12.231
+Paris,France,1979,12.235
+Paris,France,1980,12.219
+Paris,France,1981,12.100
+Paris,France,1982,12.520
+Paris,France,1983,12.267
+Paris,France,1984,12.201
+Paris,France,1985,11.204
+Paris,France,1986,12.413
+Paris,France,1987,12.595
+Paris,France,1988,11.970
+Paris,France,1989,11.918
+Paris,France,1990,12.899
+Paris,France,1991,11.438
+Paris,France,1992,12.346
+Paris,France,1993,13.145
+Paris,France,1994,11.822
+Paris,France,1995,12.487
+Paris,France,1996,12.983
+Paris,France,1997,12.199
+Paris,France,1998,12.489
+Paris,France,1999,12.643
+Paris,France,2000,11.938
+Paris,France,2001,12.283
+Paris,France,2002,12.454
+Paris,France,2003,12.685
+Paris,France,2004,12.359
+Paris,France,2005,12.313
+Paris,France,2006,12.003
+Paris,France,2007,12.284
+Paris,France,2008,12.803
+Paris,France,2009,12.506
+Paris,France,2010,12.142
+Paris,France,2011,12.165
+Paris,France,2012,13.587
+Paris,France,2013,12.995
+Tokyo,Japan,1850,15.255
+Tokyo,Japan,1851,13.964
+Tokyo,Japan,1852,15.251
+Tokyo,Japan,1853,15.197
+Tokyo,Japan,1854,15.681
+Tokyo,Japan,1855,15.181
+Tokyo,Japan,1856,14.986
+Tokyo,Japan,1857,15.226
+Tokyo,Japan,1858,14.243
+Tokyo,Japan,1859,15.438
+Tokyo,Japan,1860,15.159
+Tokyo,Japan,1861,14.752
+Tokyo,Japan,1862,15.568
+Tokyo,Japan,1863,15.766
+Tokyo,Japan,1864,14.487
+Tokyo,Japan,1865,14.786
+Tokyo,Japan,1866,15.175
+Tokyo,Japan,1867,15.137
+Tokyo,Japan,1868,14.910
+Tokyo,Japan,1869,14.686
+Tokyo,Japan,1870,15.930
+Tokyo,Japan,1871,15.503
+Tokyo,Japan,1872,14.616
+Tokyo,Japan,1873,14.562
+Tokyo,Japan,1874,15.788
+Tokyo,Japan,1875,15.509
+Tokyo,Japan,1876,15.849
+Tokyo,Japan,1877,15.452
+Tokyo,Japan,1878,14.786
+Tokyo,Japan,1879,15.246
+Tokyo,Japan,1880,14.286
+Tokyo,Japan,1881,14.858
+Tokyo,Japan,1882,15.141
+Tokyo,Japan,1883,15.382
+Tokyo,Japan,1884,14.889
+Tokyo,Japan,1885,15.139
+Tokyo,Japan,1886,15.380
+Tokyo,Japan,1887,15.355
+Tokyo,Japan,1888,15.468
+Tokyo,Japan,1889,15.305
+Tokyo,Japan,1890,15.101
+Tokyo,Japan,1891,15.555
+Tokyo,Japan,1892,15.267
+Tokyo,Japan,1893,14.926
+Tokyo,Japan,1894,15.015
+Tokyo,Japan,1895,15.275
+Tokyo,Japan,1896,15.240
+Tokyo,Japan,1897,15.356
+Tokyo,Japan,1898,15.302
+Tokyo,Japan,1899,15.382
+Tokyo,Japan,1900,15.268
+Tokyo,Japan,1901,14.828
+Tokyo,Japan,1902,15.510
+Tokyo,Japan,1903,15.773
+Tokyo,Japan,1904,15.535
+Tokyo,Japan,1905,15.295
+Tokyo,Japan,1906,15.560
+Tokyo,Japan,1907,15.005
+Tokyo,Japan,1908,14.643
+Tokyo,Japan,1909,15.436
+Tokyo,Japan,1910,15.051
+Tokyo,Japan,1911,15.729
+Tokyo,Japan,1912,15.011
+Tokyo,Japan,1913,14.404
+Tokyo,Japan,1914,15.050
+Tokyo,Japan,1915,16.108
+Tokyo,Japan,1916,15.335
+Tokyo,Japan,1917,14.951
+Tokyo,Japan,1918,15.205
+Tokyo,Japan,1919,15.730
+Tokyo,Japan,1920,15.732
+Tokyo,Japan,1921,15.615
+Tokyo,Japan,1922,16.150
+Tokyo,Japan,1923,15.850
+Tokyo,Japan,1924,15.571
+Tokyo,Japan,1925,15.830
+Tokyo,Japan,1926,16.265
+Tokyo,Japan,1927,16.003
+Tokyo,Japan,1928,16.036
+Tokyo,Japan,1929,15.206
+Tokyo,Japan,1930,15.592
+Tokyo,Japan,1931,15.955
+Tokyo,Japan,1932,15.557
+Tokyo,Japan,1933,16.116
+Tokyo,Japan,1934,15.939
+Tokyo,Japan,1935,16.076
+Tokyo,Japan,1936,15.641
+Tokyo,Japan,1937,16.757
+Tokyo,Japan,1938,16.247
+Tokyo,Japan,1939,15.678
+Tokyo,Japan,1940,15.813
+Tokyo,Japan,1941,16.828
+Tokyo,Japan,1942,15.666
+Tokyo,Japan,1943,16.166
+Tokyo,Japan,1944,16.222
+Tokyo,Japan,1945,15.845
+Tokyo,Japan,1946,15.389
+Tokyo,Japan,1947,15.944
+Tokyo,Japan,1948,16.027
+Tokyo,Japan,1949,16.348
+Tokyo,Japan,1950,16.223
+Tokyo,Japan,1951,15.933
+Tokyo,Japan,1952,16.279
+Tokyo,Japan,1953,16.167
+Tokyo,Japan,1954,16.048
+Tokyo,Japan,1955,16.001
+Tokyo,Japan,1956,15.896
+Tokyo,Japan,1957,16.282
+Tokyo,Japan,1958,15.600
+Tokyo,Japan,1959,15.784
+Tokyo,Japan,1960,16.052
+Tokyo,Japan,1961,15.479
+Tokyo,Japan,1962,15.904
+Tokyo,Japan,1963,15.290
+Tokyo,Japan,1964,15.834
+Tokyo,Japan,1965,16.350
+Tokyo,Japan,1966,16.363
+Tokyo,Japan,1967,16.130
+Tokyo,Japan,1968,16.074
+Tokyo,Japan,1969,15.615
+Tokyo,Japan,1970,16.927
+Tokyo,Japan,1971,16.418
+Tokyo,Japan,1972,16.664
+Tokyo,Japan,1973,15.888
+Tokyo,Japan,1974,16.182
+Tokyo,Japan,1975,15.544
+Tokyo,Japan,1976,16.599
+Tokyo,Japan,1977,16.676
+Tokyo,Japan,1978,15.559
+Tokyo,Japan,1979,16.312
+Tokyo,Japan,1980,16.601
+Tokyo,Japan,1981,15.660
+Tokyo,Japan,1982,15.650
+Tokyo,Japan,1983,15.970
+Tokyo,Japan,1984,16.160
+Tokyo,Japan,1985,15.866
+Tokyo,Japan,1986,16.456
+Tokyo,Japan,1987,16.559
+Tokyo,Japan,1988,16.729
+Tokyo,Japan,1989,16.772
+Tokyo,Japan,1990,17.108
+Tokyo,Japan,1991,16.989
+Tokyo,Japan,1992,16.015
+Tokyo,Japan,1993,16.354
+Tokyo,Japan,1994,16.148
+Tokyo,Japan,1995,16.158
+Tokyo,Japan,1996,16.573
+Tokyo,Japan,1997,16.624
+Tokyo,Japan,1998,16.835
+Tokyo,Japan,1999,16.020
+Tokyo,Japan,2000,16.177
+Tokyo,Japan,2001,16.679
+Tokyo,Japan,2002,16.626
+Tokyo,Japan,2003,16.598
+Tokyo,Japan,2004,16.714
+Tokyo,Japan,2005,16.452
+Tokyo,Japan,2006,17.054
+Tokyo,Japan,2007,16.932
+Tokyo,Japan,2008,16.772
+Tokyo,Japan,2009,16.556
+Tokyo,Japan,2010,16.772
+Tokyo,Japan,2011,15.770
+Tokyo,Japan,2012,16.484
+Tokyo,Japan,2013,16.909
+Sydney,Australia,1850,16.898
+Sydney,Australia,1851,17.580
+Sydney,Australia,1852,17.561
+Sydney,Australia,1853,16.952
+Sydney,Australia,1854,17.405
+Sydney,Australia,1855,17.382
+Sydney,Australia,1856,17.693
+Sydney,Australia,1857,17.756
+Sydney,Australia,1858,17.500
+Sydney,Australia,1859,17.176
+Sydney,Australia,1860,17.462
+Sydney,Australia,1861,17.497
+Sydney,Australia,1862,17.820
+Sydney,Australia,1863,17.647
+Sydney,Australia,1864,17.244
+Sydney,Australia,1865,16.995
+Sydney,Australia,1866,17.391
+Sydney,Australia,1867,17.248
+Sydney,Australia,1868,17.103
+Sydney,Australia,1869,17.506
+Sydney,Australia,1870,17.360
+Sydney,Australia,1871,17.603
+Sydney,Australia,1872,17.774
+Sydney,Australia,1873,17.404
+Sydney,Australia,1874,18.504
+Sydney,Australia,1875,17.450
+Sydney,Australia,1876,18.024
+Sydney,Australia,1877,17.637
+Sydney,Australia,1878,18.040
+Sydney,Australia,1879,16.648
+Sydney,Australia,1880,17.303
+Sydney,Australia,1881,17.708
+Sydney,Australia,1882,17.855
+Sydney,Australia,1883,18.554
+Sydney,Australia,1884,17.754
+Sydney,Australia,1885,18.142
+Sydney,Australia,1886,17.943
+Sydney,Australia,1887,18.021
+Sydney,Australia,1888,17.852
+Sydney,Australia,1889,17.591
+Sydney,Australia,1890,17.863
+Sydney,Australia,1891,17.234
+Sydney,Australia,1892,18.144
+Sydney,Australia,1893,17.271
+Sydney,Australia,1894,17.784
+Sydney,Australia,1895,18.538
+Sydney,Australia,1896,17.607
+Sydney,Australia,1897,17.711
+Sydney,Australia,1898,18.175
+Sydney,Australia,1899,17.727
+Sydney,Australia,1900,17.400
+Sydney,Australia,1901,17.833
+Sydney,Australia,1902,17.969
+Sydney,Australia,1903,18.027
+Sydney,Australia,1904,17.441
+Sydney,Australia,1905,18.458
+Sydney,Australia,1906,18.431
+Sydney,Australia,1907,17.778
+Sydney,Australia,1908,17.886
+Sydney,Australia,1909,17.614
+Sydney,Australia,1910,18.358
+Sydney,Australia,1911,17.518
+Sydney,Australia,1912,18.077
+Sydney,Australia,1913,17.623
+Sydney,Australia,1914,17.545
+Sydney,Australia,1915,18.118
+Sydney,Australia,1916,18.371
+Sydney,Australia,1917,17.841
+Sydney,Australia,1918,17.582
+Sydney,Australia,1919,18.186
+Sydney,Australia,1920,17.849
+Sydney,Australia,1921,18.001
+Sydney,Australia,1922,18.494
+Sydney,Australia,1923,18.346
+Sydney,Australia,1924,17.693
+Sydney,Australia,1925,18.823
+Sydney,Australia,1926,17.919
+Sydney,Australia,1927,18.240
+Sydney,Australia,1928,17.675
+Sydney,Australia,1929,17.925
+Sydney,Australia,1930,17.251
+Sydney,Australia,1931,18.674
+Sydney,Australia,1932,18.514
+Sydney,Australia,1933,17.490
+Sydney,Australia,1934,17.383
+Sydney,Australia,1935,17.345
+Sydney,Australia,1936,18.473
+Sydney,Australia,1937,17.827
+Sydney,Australia,1938,17.996
+Sydney,Australia,1939,17.904
+Sydney,Australia,1940,17.989
+Sydney,Australia,1941,17.612
+Sydney,Australia,1942,18.066
+Sydney,Australia,1943,17.490
+Sydney,Australia,1944,18.046
+Sydney,Australia,1945,18.207
+Sydney,Australia,1946,18.280
+Sydney,Australia,1947,18.009
+Sydney,Australia,1948,17.750
+Sydney,Australia,1949,18.184
+Sydney,Australia,1950,17.936
+Sydney,Australia,1951,18.766
+Sydney,Australia,1952,18.456
+Sydney,Australia,1953,18.112
+Sydney,Australia,1954,17.980
+Sydney,Australia,1955,17.897
+Sydney,Australia,1956,17.813
+Sydney,Australia,1957,18.056
+Sydney,Australia,1958,18.325
+Sydney,Australia,1959,18.423
+Sydney,Australia,1960,18.454
+Sydney,Australia,1961,19.076
+Sydney,Australia,1962,17.965
+Sydney,Australia,1963,18.262
+Sydney,Australia,1964,19.385
+Sydney,Australia,1965,17.530
+Sydney,Australia,1966,18.079
+Sydney,Australia,1967,18.365
+Sydney,Australia,1968,18.369
+Sydney,Australia,1969,18.481
+Sydney,Australia,1970,18.233
+Sydney,Australia,1971,18.485
+Sydney,Australia,1972,18.370
+Sydney,Australia,1973,18.668
+Sydney,Australia,1974,17.613
+Sydney,Australia,1975,18.026
+Sydney,Australia,1976,18.390
+Sydney,Australia,1977,17.989
+Sydney,Australia,1978,17.994
+Sydney,Australia,1979,18.674
+Sydney,Australia,1980,18.174
+Sydney,Australia,1981,18.699
+Sydney,Australia,1982,18.754
+Sydney,Australia,1983,18.589
+Sydney,Australia,1984,18.680
+Sydney,Australia,1985,18.446
+Sydney,Australia,1986,17.936
+Sydney,Australia,1987,18.498
+Sydney,Australia,1988,18.703
+Sydney,Australia,1989,18.321
+Sydney,Australia,1990,18.504
+Sydney,Australia,1991,18.854
+Sydney,Australia,1992,18.215
+Sydney,Australia,1993,18.833
+Sydney,Australia,1994,19.334
+Sydney,Australia,1995,18.378
+Sydney,Australia,1996,18.670
+Sydney,Australia,1997,18.563
+Sydney,Australia,1998,19.250
+Sydney,Australia,1999,18.772
+Sydney,Australia,2000,19.016
+Sydney,Australia,2001,18.393
+Sydney,Australia,2002,18.674
+Sydney,Australia,2003,18.688
+Sydney,Australia,2004,17.994
+Sydney,Australia,2005,19.292
+Sydney,Australia,2006,19.087
+Sydney,Australia,2007,18.040
+Sydney,Australia,2008,19.049
+Sydney,Australia,2009,18.711
+Sydney,Australia,2010,18.954
+Sydney,Australia,2011,18.934
+Sydney,Australia,2012,18.199
+Sydney,Australia,2013,18.726
+Chicago,United States,1850,10.097
+Chicago,United States,1851,9.271
+Chicago,United States,1852,9.093
+Chicago,United States,1853,8.960
+Chicago,United States,1854,9.017
+Chicago,United States,1855,9.642
+Chicago,United States,1856,10.187
+Chicago,United States,1857,9.685
+Chicago,United States,1858,9.614
+Chicago,United States,1859,10.412
+Chicago,United States,1860,9.314
+Chicago,United States,1861,9.256
+Chicago,United States,1862,9.740
+Chicago,United States,1863,9.752
+Chicago,United States,1864,9.131
+Chicago,United States,1865,9.073
+Chicago,United States,1866,9.661
+Chicago,United States,1867,9.648
+Chicago,United States,1868,9.031
+Chicago,United States,1869,9.477
+Chicago,United States,1870,9.346
+Chicago,United States,1871,9.751
+Chicago,United States,1872,9.526
+Chicago,United States,1873,9.543
+Chicago,United States,1874,9.441
+Chicago,United States,1875,10.009
+Chicago,United States,1876,10.149
+Chicago,United States,1877,9.451
+Chicago,United States,1878,9.942
+Chicago,United States,1879,9.306
+Chicago,United States,1880,9.644
+Chicago,United States,1881,9.921
+Chicago,United States,1882,10.232
+Chicago,United States,1883,9.480
+Chicago,United States,1884,9.609
+Chicago,United States,1885,9.724
+Chicago,United States,1886,9.052
+Chicago,United States,1887,9.664
+Chicago,United States,1888,9.394
+Chicago,United States,1889,9.819
+Chicago,United States,1890,9.225
+Chicago,United States,1891,8.893
+Chicago,United States,1892,9.706
+Chicago,United States,1893,9.802
+Chicago,United States,1894,9.485
+Chicago,United States,1895,10.067
+Chicago,United States,1896,9.609
+Chicago,United States,1897,9.483
+Chicago,United States,1898,9.924
+Chicago,United States,1899,9.113
+Chicago,United States,1900,9.477
+Chicago,United States,1901,9.747
+Chicago,United States,1902,10.102
+Chicago,United States,1903,9.705
+Chicago,United States,1904,9.901
+Chicago,United States,1905,9.523
+Chicago,United States,1906,9.914
+Chicago,United States,1907,10.467
+Chicago,United States,1908,9.535
+Chicago,United States,1909,10.764
+Chicago,United States,1910,9.568
+Chicago,United States,1911,9.840
+Chicago,United States,1912,9.911
+Chicago,United States,1913,10.260
+Chicago,United States,1914,9.364
+Chicago,United States,1915,9.027
+Chicago,United States,1916,10.118
+Chicago,United States,1917,10.202
+Chicago,United States,1918,10.142
+Chicago,United States,1919,10.953
+Chicago,United States,1920,9.992
+Chicago,United States,1921,10.020
+Chicago,United States,1922,10.299
+Chicago,United States,1923,10.084
+Chicago,United States,1924,10.611
+Chicago,United States,1925,9.459
+Chicago,United States,1926,9.814
+Chicago,United States,1927,8.595
+Chicago,United States,1928,10.307
+Chicago,United States,1929,9.843
+Chicago,United States,1930,10.370
+Chicago,United States,1931,10.872
+Chicago,United States,1932,10.017
+Chicago,United States,1933,9.927
+Chicago,United States,1934,9.839
+Chicago,United States,1935,9.713
+Chicago,United States,1936,9.806
+Chicago,United States,1937,10.324
+Chicago,United States,1938,10.093
+Chicago,United States,1939,10.114
+Chicago,United States,1940,10.028
+Chicago,United States,1941,10.473
+Chicago,United States,1942,10.315
+Chicago,United States,1943,10.071
+Chicago,United States,1944,10.404
+Chicago,United States,1945,10.087
+Chicago,United States,1946,9.697
+Chicago,United States,1947,10.751
+Chicago,United States,1948,10.365
+Chicago,United States,1949,9.807
+Chicago,United States,1950,10.632
+Chicago,United States,1951,10.349
+Chicago,United States,1952,9.595
+Chicago,United States,1953,10.876
+Chicago,United States,1954,10.376
+Chicago,United States,1955,10.610
+Chicago,United States,1956,10.343
+Chicago,United States,1957,10.215
+Chicago,United States,1958,9.666
+Chicago,United States,1959,10.685
+Chicago,United States,1960,10.320
+Chicago,United States,1961,10.204
+Chicago,United States,1962,10.470
+Chicago,United States,1963,10.372
+Chicago,United States,1964,10.622
+Chicago,United States,1965,10.215
+Chicago,United States,1966,10.360
+Chicago,United States,1967,9.530
+Chicago,United States,1968,10.228
+Chicago,United States,1969,10.679
+Chicago,United States,1970,10.955
+Chicago,United States,1971,10.286
+Chicago,United States,1972,10.395
+Chicago,United States,1973,11.088
+Chicago,United States,1974,10.336
+Chicago,United States,1975,10.772
+Chicago,United States,1976,11.161
+Chicago,United States,1977,10.518
+Chicago,United States,1978,11.004
+Chicago,United States,1979,10.241
+Chicago,United States,1980,10.621
+Chicago,United States,1981,10.519
+Chicago,United States,1982,10.608
+Chicago,United States,1983,11.026
+Chicago,United States,1984,11.542
+Chicago,United States,1985,10.332
+Chicago,United States,1986,10.380
+Chicago,United States,1987,10.821
+Chicago,United States,1988,10.213
+Chicago,United States,1989,10.846
+Chicago,United States,1990,10.888
+Chicago,United States,1991,10.561
+Chicago,United States,1992,10.897
+Chicago,United States,1993,10.077
+Chicago,United States,1994,11.014
+Chicago,United States,1995,10.104
+Chicago,United States,1996,10.456
+Chicago,United States,1997,10.525
+Chicago,United States,1998,10.600
+Chicago,United States,1999,11.117
+Chicago,United States,2000,10.819
+Chicago,United States,2001,10.640
+Chicago,United States,2002,11.029
+Chicago,United States,2003,11.457
+Chicago,United States,2004,10.840
+Chicago,United States,2005,10.997
+Chicago,United States,2006,11.360
+Chicago,United States,2007,10.984
+Chicago,United States,2008,10.377
+Chicago,United States,2009,11.900
+Chicago,United States,2010,11.800
+Chicago,United States,2011,10.136
+Chicago,United States,2012,10.928
+Chicago,United States,2013,11.124
+Cairo,Egypt,1850,21.886
+Cairo,Egypt,1851,21.768
+Cairo,Egypt,1852,21.393
+Cairo,Egypt,1853,21.083
+Cairo,Egypt,1854,21.548
+Cairo,Egypt,1855,21.923
+Cairo,Egypt,1856,21.076
+Cairo,Egypt,1857,21.105
+Cairo,Egypt,1858,21.509
+Cairo,Egypt,1859,20.748
+Cairo,Egypt,1860,21.422
+Cairo,Egypt,1861,21.356
+Cairo,Egypt,1862,21.715
+Cairo,Egypt,1863,21.259
+Cairo,Egypt,1864,21.191
+Cairo,Egypt,1865,21.391
+Cairo,Egypt,1866,21.534
+Cairo,Egypt,1867,21.293
+Cairo,Egypt,1868,21.569
+Cairo,Egypt,1869,21.870
+Cairo,Egypt,1870,22.049
+Cairo,Egypt,1871,22.263
+Cairo,Egypt,1872,21.273
+Cairo,Egypt,1873,21.425
+Cairo,Egypt,1874,20.606
+Cairo,Egypt,1875,22.365
+Cairo,Egypt,1876,21.321
+Cairo,Egypt,1877,21.604
+Cairo,Egypt,1878,21.833
+Cairo,Egypt,1879,21.088
+Cairo,Egypt,1880,21.824
+Cairo,Egypt,1881,21.634
+Cairo,Egypt,1882,20.922
+Cairo,Egypt,1883,21.776
+Cairo,Egypt,1884,22.144
+Cairo,Egypt,1885,20.927
+Cairo,Egypt,1886,22.004
+Cairo,Egypt,1887,21.773
+Cairo,Egypt,1888,21.887
+Cairo,Egypt,1889,21.881
+Cairo,Egypt,1890,22.234
+Cairo,Egypt,1891,21.631
+Cairo,Egypt,1892,22.078
+Cairo,Egypt,1893,21.573
+Cairo,Egypt,1894,22.036
+Cairo,Egypt,1895,21.428
+Cairo,Egypt,1896,21.719
+Cairo,Egypt,1897,22.463
+Cairo,Egypt,1898,21.958
+Cairo,Egypt,1899,21.725
+Cairo,Egypt,1900,21.339
+Cairo,Egypt,1901,21.490
+Cairo,Egypt,1902,21.892
+Cairo,Egypt,1903,22.200
+Cairo,Egypt,1904,22.004
+Cairo,Egypt,1905,22.052
+Cairo,Egypt,1906,21.835
+Cairo,Egypt,1907,22.402
+Cairo,Egypt,1908,21.715
+Cairo,Egypt,1909,21.661
+Cairo,Egypt,1910,22.246
+Cairo,Egypt,1911,21.926
+Cairo,Egypt,1912,21.799
+Cairo,Egypt,1913,21.690
+Cairo,Egypt,1914,21.827
+Cairo,Egypt,1915,22.190
+Cairo,Egypt,1916,22.092
+Cairo,Egypt,1917,21.477
+Cairo,Egypt,1918,22.142
+Cairo,Egypt,1919,22.053
+Cairo,Egypt,1920,21.592
+Cairo,Egypt,1921,22.312
+Cairo,Egypt,1922,21.901
+Cairo,Egypt,1923,21.890
+Cairo,Egypt,1924,22.353
+Cairo,Egypt,1925,22.574
+Cairo,Egypt,1926,21.781
+Cairo,Egypt,1927,22.243
+Cairo,Egypt,1928,21.728
+Cairo,Egypt,1929,23.016
+Cairo,Egypt,1930,21.904
+Cairo,Egypt,1931,22.590
+Cairo,Egypt,1932,21.865
+Cairo,Egypt,1933,22.460
+Cairo,Egypt,1934,23.034
+Cairo,Egypt,1935,21.142
+Cairo,Egypt,1936,21.996
+Cairo,Egypt,1937,22.382
+Cairo,Egypt,1938,22.156
+Cairo,Egypt,1939,21.938
+Cairo,Egypt,1940,23.078
+Cairo,Egypt,1941,22.261
+Cairo,Egypt,1942,21.583
+Cairo,Egypt,1943,22.595
+Cairo,Egypt,1944,21.577
+Cairo,Egypt,1945,22.738
+Cairo,Egypt,1946,22.059
+Cairo,Egypt,1947,22.360
+Cairo,Egypt,1948,22.819
+Cairo,Egypt,1949,22.375
+Cairo,Egypt,1950,21.784
+Cairo,Egypt,1951,21.674
+Cairo,Egypt,1952,22.838
+Cairo,Egypt,1953,22.674
+Cairo,Egypt,1954,22.065
+Cairo,Egypt,1955,22.748
+Cairo,Egypt,1956,22.615
+Cairo,Egypt,1957,22.689
+Cairo,Egypt,1958,21.539
+Cairo,Egypt,1959,22.335
+Cairo,Egypt,1960,22.829
+Cairo,Egypt,1961,22.776
+Cairo,Egypt,1962,22.848
+Cairo,Egypt,1963,21.526
+Cairo,Egypt,1964,22.590
+Cairo,Egypt,1965,22.733
+Cairo,Egypt,1966,23.570
+Cairo,Egypt,1967,22.182
+Cairo,Egypt,1968,22.445
+Cairo,Egypt,1969,22.605
+Cairo,Egypt,1970,22.959
+Cairo,Egypt,1971,22.441
+Cairo,Egypt,1972,23.091
+Cairo,Egypt,1973,22.331
+Cairo,Egypt,1974,22.767
+Cairo,Egypt,1975,22.463
+Cairo,Egypt,1976,22.751
+Cairo,Egypt,1977,22.426
+Cairo,Egypt,1978,22.078
+Cairo,Egypt,1979,23.168
+Cairo,Egypt,1980,22.866
+Cairo,Egypt,1981,22.536
+Cairo,Egypt,1982,22.854
+Cairo,Egypt,1983,23.184
+Cairo,Egypt,1984,22.412
+Cairo,Egypt,1985,22.773
+Cairo,Egypt,1986,23.048
+Cairo,Egypt,1987,23.057
+Cairo,Egypt,1988,22.728
+Cairo,Egypt,1989,22.034
+Cairo,Egypt,1990,23.389
+Cairo,Egypt,1991,23.038
+Cairo,Egypt,1992,22.927
+Cairo,Egypt,1993,22.825
+Cairo,Egypt,1994,23.057
+Cairo,Egypt,1995,22.796
+Cairo,Egypt,1996,22.572
+Cairo,Egypt,1997,22.701
+Cairo,Egypt,1998,22.774
+Cairo,Egypt,1999,22.783
+Cairo,Egypt,2000,22.580
+Cairo,Egypt,2001,23.313
+Cairo,Egypt,2002,22.550
+Cairo,Egypt,2003,23.354
+Cairo,Egypt,2004,22.699
+Cairo,Egypt,2005,23.262
+Cairo,Egypt,2006,23.686
+Cairo,Egypt,2007,23.234
+Cairo,Egypt,2008,22.876
+Cairo,Egypt,2009,23.203
+Cairo,Egypt,2010,23.259
+Cairo,Egypt,2011,22.522
+Cairo,Egypt,2012,22.989
+Cairo,Egypt,2013,23.313
